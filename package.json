@@ -62,7 +62,7 @@
     "@vue/test-utils": "^2.6.0",
     "cypress": "^16.3.0",
     "eslint": "^10.15.0",
-    "eslint-plugin-cypress": "~7.0.5",
+    "eslint-plugin-cypress": "~7.2.0",
     "eslint-plugin-vue": "^10.12.1",
     "globals": "^17.14.0",
     "happy-dom": "^21.0.4",
