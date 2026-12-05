@@ -60,7 +60,7 @@
     "@vitejs/plugin-vue": "^6.1.1",
     "@types/node": "^26.6.10",
     "@vue/test-utils": "^2.6.0",
-    "cypress": "^16.3.0",
+    "cypress": "^16.5.0",
     "eslint": "^10.16.0",
     "eslint-plugin-cypress": "~7.2.0",
     "eslint-plugin-vue": "^10.13.0",
