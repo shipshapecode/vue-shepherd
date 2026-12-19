@@ -55,7 +55,7 @@
     "shepherd.js": "^16.0.0"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-vue": "^6.1.1",
     "@types/node": "^26.6.11",
